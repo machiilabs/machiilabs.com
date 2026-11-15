@@ -340,8 +340,10 @@ export const GUIDE_PAGES: ManualPage[] = [
     screenshot: "file-operations.png",
     screenshotCaption: "Move Files… in the right-click menu",
     screenshotAlt:
-      "Skagway context menu with Move Files… and the other file commands",
-    screenshotNeedsUpdate: false,
+      "Skagway context menu on a playable video with Move Files… and other everyday file commands",
+    screenshotNeedsUpdate: true,
+    screenshotStaleHash:
+      "d7cfe8844fd32167a20abda5cec899526ad33334892506405c9e612b979c9959",
     sections: [
       {
         title: "Move from inside Skagway",
