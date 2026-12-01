@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { requireAdmin } from "@/lib/supabase/auth";
+import { stanScore } from "@/data/stan-score";
 import { loadDownloadSummary } from "@/lib/load-download-dashboard";
 import { DownloadsCard } from "./downloads-card";
 import { MailingListCard } from "./mailing-list-card";
@@ -86,6 +87,22 @@ export default async function AdminDashboardPage() {
       </header>
 
       <DownloadsCard initial={summary} />
+
+      <Link
+        href="/admin/siphon"
+        className="mt-4 flex items-start justify-between gap-6 rounded-lg border border-white/10 bg-white/[0.03] px-5 py-5 transition hover:border-white/20 hover:bg-white/[0.05]"
+      >
+        <div>
+          <p className="text-xs tracking-wide text-fog uppercase">Siphon</p>
+          <p className="mt-2 font-display text-3xl font-bold tracking-tight text-snow">
+            {stanScore.intelligence.toFixed(1)}%
+          </p>
+          <p className="mt-2 text-sm text-fog">
+            {stanScore.working} working of {stanScore.tested} tested sites
+          </p>
+        </div>
+        <p className="shrink-0 text-right text-sm text-fog">Stan Score</p>
+      </Link>
 
       <MailingListCard />
 
