@@ -1,14 +1,12 @@
 /**
  * Snapshot of Project Rebel's Stan Score.
  * Source: Siphon research/coverage/intelligence.json (local, not in git).
- * Copied 2026-11-30 after batch rebel-2026-11-30-b11.
+ * Copied 2026-12-01 after batch rebel-2026-12-01-b12.
  * Only neutral-sample deep passes are in the score. Handed-over site fixes are not.
+ *
+ * This repo is public. Never put site names here: Siphon's supported sites are
+ * never public. The per-site lists live in the private Siphon repo (listUrl).
  */
-
-export type StanHost = {
-  host: string;
-  reason: string;
-};
 
 export type StanCheckpoint = {
   label: string;
@@ -19,98 +17,13 @@ export type StanCheckpoint = {
 };
 
 export const stanScore = {
-  updated: "2026-11-30",
-  intelligence: 97.6,
-  working: 41,
-  tested: 42,
-  batch: "rebel-2026-11-30-b11",
-  note: "41 of 42 tested sites worked. A tested site is one a guest can watch. A geo-restricted video is tested with the VPN set to the country where a guest can watch it. Hosts that do not resolve, are DRM, are paid-only, or that Siphon will not attempt are evaluated and then left out of both counts.",
-  successes: [
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-    "[site]",
-  ],
-  fails: [
-    {
-      host: "[site]",
-      reason: "The player info request returns HTTP 500.",
-    },
-  ] satisfies StanHost[],
-  excluded: [
-    {
-      host: "[site]",
-      reason: "Product marketing site, not a video a guest watches.",
-    },
-    {
-      host: "[site]",
-      reason: "Developer portal, not a watch page.",
-    },
-    { host: "[site]", reason: "Unreachable." },
-    {
-      host: "[site]",
-      reason: "Does not resolve. A CDN hostname, not a watch page.",
-    },
-    { host: "[site]", reason: "Kakao TV, the video service, has ended." },
-    { host: "[site]", reason: "Unreachable." },
-    { host: "[site]", reason: "Unreachable." },
-    { host: "[site]", reason: "DRM." },
-    { host: "[site]", reason: "Unreachable." },
-    { host: "[site]", reason: "Does not resolve." },
-    {
-      host: "[site]",
-      reason: "Marketing site. The only clips are a few seconds long.",
-    },
-    { host: "[site]", reason: "Does not resolve." },
-    { host: "[site]", reason: "Unreachable." },
-    { host: "[site]", reason: "Unreachable." },
-    { host: "[site]", reason: "No public video a guest can watch." },
-    {
-      host: "[site]",
-      reason: "The watch page loads, and the player host is down.",
-    },
-    {
-      host: "[site]",
-      reason: "Not a site. Parsed from a Downie report.",
-    },
-  ] satisfies StanHost[],
+  updated: "2026-12-01",
+  intelligence: 97.8,
+  working: 44,
+  tested: 45,
+  batch: "rebel-2026-12-01-b12",
+  note: "44 of 45 tested sites worked. A tested site is one a guest can watch. A geo-restricted video is tested with the VPN set to the country where a guest can watch it. Hosts that do not resolve, are DRM, are paid-only, or that Siphon will not attempt are evaluated and then left out of both counts.",
+  listUrl: "https://github.com/machiilabs/Siphon/blob/main/docs/stan-score.md",
   history: [
     { label: "Batch 1", date: "2026-11-23", intelligence: 81.8, working: 9, tested: 11 },
     { label: "Batch 2", date: "2026-11-23", intelligence: 64.7, working: 11, tested: 17 },
@@ -125,5 +38,6 @@ export const stanScore = {
     { label: "Italy retest", date: "2026-11-30", intelligence: 97.2, working: 35, tested: 36 },
     { label: "Batch 10", date: "2026-11-30", intelligence: 97.4, working: 38, tested: 39 },
     { label: "Batch 11", date: "2026-11-30", intelligence: 97.6, working: 41, tested: 42 },
+    { label: "Batch 12", date: "2026-12-01", intelligence: 97.8, working: 44, tested: 45 },
   ] satisfies StanCheckpoint[],
 };
