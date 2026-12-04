@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { requireAdmin } from "@/lib/supabase/auth";
-import { stanScore, type StanHost } from "@/data/stan-score";
+import { stanScore } from "@/data/stan-score";
 import { signOutAdmin } from "../actions";
 
 export const metadata: Metadata = {
@@ -20,27 +20,7 @@ function formatUpdated(iso: string): string {
   });
 }
 
-function HostReasons({ hosts }: { hosts: StanHost[] }) {
-  return (
-    <ul className="mt-4 divide-y divide-white/10 border-y border-white/10">
-      {hosts.map((item) => (
-        <li key={item.host} className="py-3">
-          <p className="font-medium text-snow">{item.host}</p>
-          <p className="mt-0.5 text-sm text-fog">{item.reason}</p>
-        </li>
-      ))}
-    </ul>
-  );
-}
-
 export default async function SiphonDashboardPage() {
-  if (
-    stanScore.successes.length !== stanScore.working ||
-    stanScore.successes.length + stanScore.fails.length !== stanScore.tested
-  ) {
-    throw new Error("Stan snapshot counts do not match its lists");
-  }
-
   const user = await requireAdmin();
   const score = stanScore.intelligence.toFixed(1);
 
@@ -112,48 +92,23 @@ export default async function SiphonDashboardPage() {
 
       <section className="mt-12">
         <h2 className="font-display text-lg font-semibold text-snow">
-          Working
-          <span className="ml-2 text-sm font-normal text-fog">
-            {stanScore.successes.length}
-          </span>
+          Site lists
         </h2>
-        <ul className="mt-4 grid gap-x-8 sm:grid-cols-2 lg:grid-cols-3">
-          {stanScore.successes.map((host) => (
-            <li
-              key={host}
-              className="border-b border-white/10 py-2 text-sm text-snow"
-            >
-              {host}
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <section className="mt-12">
-        <h2 className="font-display text-lg font-semibold text-snow">
-          Failed, and in the score
-          <span className="ml-2 text-sm font-normal text-fog">
-            {stanScore.fails.length}
-          </span>
-        </h2>
-        <p className="mt-1 text-sm text-fog">
-          A guest can watch these. The download did not succeed, so they count
-          against the score.
+        <p className="mt-1 max-w-2xl text-sm text-fog">
+          Which sites worked, failed or were left out of the score. They stay
+          in the private Siphon repo, because Siphon&rsquo;s supported sites
+          are never public.
         </p>
-        <HostReasons hosts={stanScore.fails} />
-      </section>
-
-      <section className="mt-12">
-        <h2 className="font-display text-lg font-semibold text-snow">
-          Evaluated, not in the score
-          <span className="ml-2 text-sm font-normal text-fog">
-            {stanScore.excluded.length}
-          </span>
-        </h2>
-        <p className="mt-1 text-sm text-fog">
-          Unreachable, DRM, paid-only, or not a video a guest can watch.
+        <p className="mt-4">
+          <a
+            href={stanScore.listUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sm text-snow underline-offset-4 hover:underline"
+          >
+            Open the site lists on GitHub →
+          </a>
         </p>
-        <HostReasons hosts={stanScore.excluded} />
       </section>
 
       <p className="mt-12 text-sm text-fog">
