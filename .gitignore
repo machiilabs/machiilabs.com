@@ -46,3 +46,7 @@ next-env.d.ts
 
 # newsletter review screenshots (npm run newsletter snap)
 /.newsletter-review/
+
+# Claude Code (personal settings and worktrees)
+.claude/settings.local.json
+.claude/worktrees/
