@@ -6,7 +6,7 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
-        disallow: ["/admin", "/admin/", "/font-sample", "/pond", "/pond/"],
+        disallow: ["/admin", "/admin/", "/font-sample", "/pond", "/pond/", "/api/"],
       },
     ],
     sitemap: "https://machiilabs.com/sitemap.xml",
