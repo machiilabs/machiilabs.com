@@ -20,6 +20,7 @@ The Mach II Labs studio site (Next.js on Vercel, Supabase for the admin login an
 ## Exceptions to the shared rules
 
 - The site has no app build: "build and install after every change" means `npm run build` passes, and the owner reviews the Vercel preview on the PR.
+- No `ROADMAP.md` or `CHANGELOG.md`. Site changes are recorded in each product's release notes (for Skagway, `src/lib/skagway-releases.ts`) and in the merged pull requests.
 
 ## Release branches and shipping
 
