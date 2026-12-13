@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://machiilabs.com/privacy" },
 };
 
-const lastUpdated = "November 9, 2026";
+const lastUpdated = "December 12, 2026";
 
 export default function PrivacyPage() {
   return (
@@ -141,20 +141,90 @@ export default function PrivacyPage() {
             images are off until you load them.
           </p>
           <p className="mt-3 text-sm leading-relaxed text-[#4b5563]">
-            For Gmail, Liszt Mail uses Google&apos;s access only to show,
-            organize, and send your mail on your device. We never transfer or
-            sell it, or use it for advertising or AI, and no person at Mach II
-            Labs can read it. Liszt Mail&apos;s use and transfer of information
-            received from Google APIs will adhere to the{" "}
+            Your tags, Smart Views, pins and decisions about senders are kept
+            in a folder named Liszt in your own mail accounts, so your devices
+            stay in step. The app also downloads a public list of known
+            trackers about once a week. That request says nothing about you or
+            your mail.
+          </p>
+          <h4 className="mt-5 text-sm font-semibold text-[#1a1a1a]">
+            Gmail: what Liszt Mail accesses
+          </h4>
+          <p className="mt-3 text-sm leading-relaxed text-[#4b5563]">
+            When you add a Gmail account and sign in with Google, Liszt Mail
+            accesses your Gmail messages (headers, text and attachments), your
+            folders and labels, whether messages are read or starred, and the
+            email address of your Google account. It uses Gmail&apos;s
+            standard mail connections (IMAP and SMTP) with the access you
+            grant.
+          </p>
+          <h4 className="mt-5 text-sm font-semibold text-[#1a1a1a]">
+            Gmail: how it is used
+          </h4>
+          <p className="mt-3 text-sm leading-relaxed text-[#4b5563]">
+            Only to give you the app&apos;s features: showing, searching and
+            organizing your mail, applying the rules you set, telling you
+            about new mail, and sending the mail you write. Your email address
+            tells the app which account you signed in to. Liszt Mail never
+            uses your Gmail data for advertising, or to train or run AI
+            models.
+          </p>
+          <h4 className="mt-5 text-sm font-semibold text-[#1a1a1a]">
+            Gmail: sharing
+          </h4>
+          <p className="mt-3 text-sm leading-relaxed text-[#4b5563]">
+            Liszt Mail connects directly from your device to Google. Mach II
+            Labs has no server that receives your Gmail data or your sign-in,
+            no person at Mach II Labs can read it, and we never sell it or
+            transfer it to anyone. If you use iCloud Keychain, Apple syncs
+            your sign-in between your own devices with end-to-end encryption,
+            so neither Apple nor Mach II Labs can read it.
+          </p>
+          <p className="mt-3 text-sm leading-relaxed text-[#4b5563]">
+            Liszt Mail&apos;s use and transfer of information received from
+            Google APIs will adhere to the{" "}
             <a href="https://developers.google.com/terms/api-services-user-data-policy" className="text-[#1a1a1a] underline-offset-4 hover:text-[#8a5a20] hover:underline">
               Google API Services User Data Policy
             </a>
-            , including the Limited Use requirements. You can revoke access in
-            your{" "}
+            , including the Limited Use requirements.
+          </p>
+          <h4 className="mt-5 text-sm font-semibold text-[#1a1a1a]">
+            Gmail: how it is protected
+          </h4>
+          <p className="mt-3 text-sm leading-relaxed text-[#4b5563]">
+            Every connection to Google is encrypted (TLS). You sign in on
+            Google&apos;s own page, so Liszt Mail never sees your Google
+            password. Your sign-in is kept in the system Keychain. Your mail
+            is kept in the app&apos;s own private storage on your device,
+            which iPhone and iPad encrypt, as does a Mac with FileVault turned
+            on.
+          </p>
+          <h4 className="mt-5 text-sm font-semibold text-[#1a1a1a]">
+            Gmail: how long it is kept, and how to delete it
+          </h4>
+          <p className="mt-3 text-sm leading-relaxed text-[#4b5563]">
+            Your mail stays on your device while the account is in Liszt
+            Mail. Removing the account deletes its mail from that device,
+            including attachments the app downloaded and its search index.
+            Files you saved elsewhere are yours and stay where you put them.
+          </p>
+          <p className="mt-3 text-sm leading-relaxed text-[#4b5563]">
+            When you remove the account, you choose whether to remove it from
+            your other devices as well. If you do, Liszt Mail also deletes
+            your saved sign-in and cancels its access at Google. If you remove
+            it from one device only, your sign-in stays in your Keychain for
+            the others. You can cancel access yourself at any time in your{" "}
             <a href="https://myaccount.google.com/permissions" className="text-[#1a1a1a] underline-offset-4 hover:text-[#8a5a20] hover:underline">
               Google Account
             </a>
             .
+          </p>
+          <p className="mt-3 text-sm leading-relaxed text-[#4b5563]">
+            On iPhone and iPad, deleting the app also deletes the mail it
+            stored. On a Mac, remove your accounts before deleting the app,
+            because macOS keeps an app&apos;s data when the app goes in the
+            Trash. Mail at Google is not affected by removing an account or
+            deleting the app.
           </p>
 
           <h3 className="mt-6 text-base font-semibold text-[#1a1a1a]">
@@ -212,7 +282,9 @@ export default function PrivacyPage() {
             Announcement emails are kept until you unsubscribe. Support mail is
             kept as long as we need it to help you. Aggregate visit and
             download counts are kept to understand traffic over time. Hosting
-            logs follow each provider&apos;s ordinary retention.
+            logs follow each provider&apos;s ordinary retention. Mail in Liszt
+            Mail is never on our systems; how long it stays on your device is
+            described under Liszt Mail above.
           </p>
         </section>
 
