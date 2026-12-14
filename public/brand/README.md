@@ -10,6 +10,8 @@ Hand-traced from concept 3 via `scripts/trace-logo-mark.html`, then locked as SV
 
 ## Files to share
 
+Previews and downloads: `https://machiilabs.com/brand`. Each file is also there as a 4096-pixel-wide `.png` with the same name.
+
 Transparent backgrounds, cropped to the edges (add your own clear space). The lettering is outlined, so no font is needed.
 
 | File | Address | Use |
@@ -18,7 +20,7 @@ Transparent backgrounds, cropped to the edges (add your own clear space). The le
 | [`mach-ii-labs-logo-dark-background.svg`](mach-ii-labs-logo-dark-background.svg) | `https://machiilabs.com/brand/mach-ii-labs-logo-dark-background.svg` | Full logo, Snow “Mach II” |
 | [`mach-ii-labs-mark.svg`](mach-ii-labs-mark.svg) | `https://machiilabs.com/brand/mach-ii-labs-mark.svg` | Mark only, any background |
 
-Opened in a browser tab, the dark-background address shows the logo on an Ink page ([`on-dark.html`](on-dark.html), set up in `next.config.ts`); embeds get the transparent SVG. To save the file from that page, right-click the logo and save the image.
+Opened in a browser tab, the dark-background address shows the logo on an Ink page ([`on-dark.html`](on-dark.html), set up in `next.config.ts`); embeds get the transparent SVG. Add `?download=1` to the address to skip that page.
 
 These addresses are public: keep the filenames, and replace a file's contents if the logo changes.
 

@@ -26,6 +26,7 @@ const nextConfig: NextConfig = {
         {
           source: DARK_LOGO,
           has: [{ type: "header", key: "sec-fetch-dest", value: "document" }],
+          missing: [{ type: "query", key: "download" }],
           destination: "/brand/on-dark.html",
         },
       ],
