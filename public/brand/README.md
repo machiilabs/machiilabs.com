@@ -18,6 +18,8 @@ Transparent backgrounds, cropped to the edges (add your own clear space). The le
 | [`mach-ii-labs-logo-dark-background.svg`](mach-ii-labs-logo-dark-background.svg) | `https://machiilabs.com/brand/mach-ii-labs-logo-dark-background.svg` | Full logo, Snow “Mach II” |
 | [`mach-ii-labs-mark.svg`](mach-ii-labs-mark.svg) | `https://machiilabs.com/brand/mach-ii-labs-mark.svg` | Mark only, any background |
 
+Opened in a browser tab, the dark-background address shows the logo on an Ink page ([`on-dark.html`](on-dark.html), set up in `next.config.ts`); embeds get the transparent SVG. To save the file from that page, right-click the logo and save the image.
+
 These addresses are public: keep the filenames, and replace a file's contents if the logo changes.
 
 Also: [`/favicon.svg`](/favicon.svg), [`/logo-stacked.svg`](/logo-stacked.svg) (same as the dark-background logo), [`/logo.svg`](/logo.svg) (horizontal lockup; its lettering is live text, so it needs Inter installed)
