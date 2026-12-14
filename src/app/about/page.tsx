@@ -84,6 +84,12 @@ export default function AboutPage() {
           >
             Terms
           </Link>
+          <Link
+            href="/brand"
+            className="font-semibold text-[#1a1a1a] underline-offset-4 hover:text-[#8a5a20] hover:underline"
+          >
+            Brand
+          </Link>
         </p>
 
         <p className="mt-14 text-sm text-[#4b5563]">

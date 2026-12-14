@@ -1,5 +1,7 @@
 import type { NextConfig } from "next";
 
+const DARK_LOGO = "/brand/mach-ii-labs-logo-dark-background.svg";
+
 const nextConfig: NextConfig = {
   // Phone and iPad on the same Wi-Fi load the dev server by LAN IP.
   // Next blocks /_next from any host other than localhost unless listed here.
@@ -12,7 +14,25 @@ const nextConfig: NextConfig = {
     return [
       { source: "/pond", headers: hidden },
       { source: "/pond/:path*", headers: hidden },
+      // This address answers with a page or the SVG (see rewrites), so caches must keep them apart.
+      { source: DARK_LOGO, headers: [{ key: "Vary", value: "Sec-Fetch-Dest" }] },
     ];
+  },
+  async rewrites() {
+    return {
+      beforeFiles: [
+        // The logo is transparent with off-white lettering, unreadable on a browser's white page. Opened in a tab
+        // it shows on a dark page; embedded or downloaded by a tool it stays the plain SVG.
+        {
+          source: DARK_LOGO,
+          has: [{ type: "header", key: "sec-fetch-dest", value: "document" }],
+          missing: [{ type: "query", key: "download" }],
+          destination: "/brand/on-dark.html",
+        },
+      ],
+      afterFiles: [],
+      fallback: [],
+    };
   },
   async redirects() {
     return [

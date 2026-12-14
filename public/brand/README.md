@@ -8,7 +8,23 @@ Hand-traced from concept 3 via `scripts/trace-logo-mark.html`, then locked as SV
 
 [`/logo-mark.svg`](/logo-mark.svg) — official mark
 
-Also: [`/favicon.svg`](/favicon.svg), [`/logo.svg`](/logo.svg) (horizontal lockup), [`/logo-stacked.svg`](/logo-stacked.svg) (primary stacked lockup)
+## Files to share
+
+Previews and downloads: `https://machiilabs.com/brand`. Each file is also there as a 4096-pixel-wide `.png` with the same name.
+
+Transparent backgrounds, cropped to the edges (add your own clear space). The lettering is outlined, so no font is needed.
+
+| File | Address | Use |
+|------|---------|-----|
+| [`mach-ii-labs-logo-light-background.svg`](mach-ii-labs-logo-light-background.svg) | `https://machiilabs.com/brand/mach-ii-labs-logo-light-background.svg` | Full logo, near-black “Mach II” (`#1a1a1a`), as on the home page |
+| [`mach-ii-labs-logo-dark-background.svg`](mach-ii-labs-logo-dark-background.svg) | `https://machiilabs.com/brand/mach-ii-labs-logo-dark-background.svg` | Full logo, Snow “Mach II” |
+| [`mach-ii-labs-mark.svg`](mach-ii-labs-mark.svg) | `https://machiilabs.com/brand/mach-ii-labs-mark.svg` | Mark only, any background |
+
+Opened in a browser tab, the dark-background address shows the logo on an Ink page ([`on-dark.html`](on-dark.html), set up in `next.config.ts`); embeds get the transparent SVG. Add `?download=1` to the address to skip that page.
+
+These addresses are public: keep the filenames, and replace a file's contents if the logo changes.
+
+Also: [`/favicon.svg`](/favicon.svg), [`/logo-stacked.svg`](/logo-stacked.svg) (same as the dark-background logo), [`/logo.svg`](/logo.svg) (horizontal lockup; its lettering is live text, so it needs Inter installed)
 
 Brand sheet (SVG): [`/brand/machii-brand-layout.svg`](/brand/machii-brand-layout.svg)
 
@@ -17,7 +33,7 @@ Home hero uses `wordmarkLayout="stacked"`.
 
 ## Primary lockup (stacked)
 
-1. **Mach II** (Snow, Inter Extra Bold) — baseline on the **chevron foot** (just above the bar)
+1. **Mach II** (Snow on dark, `#1a1a1a` on light, Inter Extra Bold) — baseline on the **chevron foot** (just above the bar)
 2. **LABS** (Horizon `#3d6f9a`, Inter Bold Italic, tracked caps) — starts flush at the **original bar’s right edge**, left-aligned with Mach II; same color as the bar extension
 3. **Bar extension** — solid **Horizon** `#3d6f9a` continues after LABS to Mach II’s right edge
 4. Tip of the chevron rises above Mach II; no extra gap between mark bar and wordmark

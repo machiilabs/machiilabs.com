@@ -21,6 +21,7 @@ export type SiteNavActive =
   | "home"
   | "privacy"
   | "about"
+  | "brand"
   | "terms";
 
 type SiteHeaderProps = {
